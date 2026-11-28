@@ -53,13 +53,13 @@ To see **your own exact balance, bonuses and reset time**, ask your connected Mi
 
 [Technical overview →](docs/architecture.md) · [WordPress connector & source availability →](docs/wordpress-connector.md)
 
-## Current availability — verified 29 October 2026
+## Download MiraQlum Operator
 
-**MiraQlum Operator 1.2.48 is active on two owner-operated WordPress sites.** Separate DEV and PROD plugins were updated from 1.2.47 without disconnecting or changing their Site IDs. Real WordPress page reads succeeded and complete site-specific capability discovery returned 77 (DEV) and 65 (PROD) capabilities. Those counts are specific to the tested sites.
+The public **WordPress Connector 1.3.22** source and installable release are now available in the official product repository.
 
-A first Slovak customer earlier reported completing independent onboarding; their first WordPress write task remains a separate verification boundary.
+**[Download the plugin and get started →](https://github.com/miraqlum/miraqlum-operator)**
 
-**WordPress.org submission, review and directory publication are pending.** This repository is a public documentation home, **not a plugin ZIP/source release or hosted-service source**. The Free offer is available within current policies. Paid Paddle checkout is not claimed as live.
+Use the named plugin ZIP in [Releases](https://github.com/miraqlum/miraqlum-operator/releases), not the automatic Source code ZIP. The hosted service is separate. This independent distribution does not claim WordPress.org approval.
 
 ## Documentation
 
@@ -83,8 +83,8 @@ MiraQlum Operator uses an explicitly authorized WordPress connection and a separ
 
 ## Open development, clear boundaries
 
-Our **WordPress plugin distribution** is intended to be auditable and released with the appropriate GPL-compatible source and licensing information. The public WordPress connector code repository and WordPress.org distribution are being prepared; **this profile repository currently contains documentation, not the distributable connector source**. The hosted service and its internal implementation are separate.
+Our **WordPress plugin distribution** is intended to be auditable and released with the appropriate GPL-compatible source and licensing information. **this profile repository contains documentation; the [product repository](https://github.com/miraqlum/miraqlum-operator) contains the distributable Connector source and releases**. The hosted service and its internal implementation are separate.
 
 **Contact:** [support@operator.miraqlum.com](mailto:support@operator.miraqlum.com) · [operator.miraqlum.com](https://operator.miraqlum.com/)
 
-<sub>MiraQlum Operator · MCP / WordPress / AI-assisted workflows · Last public documentation review: 2026-10-29.</sub>
+<sub>MiraQlum Operator · MCP / WordPress / AI-assisted workflows · Connector publication links updated: 2026-11-29.</sub>
