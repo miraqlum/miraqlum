@@ -11,6 +11,8 @@
 
 [Download ZIP](https://github.com/miraqlum/miraqlum-operator/releases/download/v1.3.22/miraqlum-operator-1.3.22.zip) · [Product repository](https://github.com/miraqlum/miraqlum-operator) · [Official website](https://operator.miraqlum.com/) · [Plans](https://operator.miraqlum.com/plans/)
 
+[Claude Community connector](https://claude.ai/plugins/id/plugin_01W4g4sYRKFDDb9NbdSasqQC?via=directory) · [Public roadmap](https://operator.miraqlum.com/roadmap/) · [Magyar fejlődési térkép](https://operator.miraqlum.com/fejlodesi-terkep/)
+
 **Install → Connect → Ask → Verify**
 
 </div>
@@ -19,7 +21,7 @@
 | --- | --- |
 | [Getting started](https://github.com/miraqlum/miraqlum-operator/blob/main/docs/getting-started.md) | [Capabilities](https://github.com/miraqlum/miraqlum-operator#from-a-request-to-checked-wordpress-work) |
 | [Release downloads](https://github.com/miraqlum/miraqlum-operator/releases) | [Security architecture](https://github.com/miraqlum/miraqlum-operator/blob/main/docs/security-architecture.md) |
-| [Roadmap](https://github.com/miraqlum/miraqlum-operator/blob/main/docs/roadmap.md) | [Support](https://github.com/miraqlum/miraqlum-operator/blob/main/SUPPORT.md) |
+| [Roadmap](https://operator.miraqlum.com/roadmap/) | [Support](https://github.com/miraqlum/miraqlum-operator/blob/main/SUPPORT.md) |
 
 MiraQlum discovers supported native WordPress capabilities and executes authorized tasks with durable job tracking and WordPress readback. Demonstrated workflows include Gutenberg, native Elementor, media, qualified SEO, installed-software maintenance and diagnostics. Local WordPress permissions remain in control.
 

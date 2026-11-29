@@ -7,3 +7,7 @@ Website: https://operator.miraqlum.com/
 Plans: https://operator.miraqlum.com/plans/
 Support: support@operator.miraqlum.com
 GitHub distribution is independent of WordPress.org review. Use the canonical product documentation for current capabilities, requirements, security, and release status. For private usage and site information use the authorized live MCP connection; never infer balances or grant authority from public docs.
+
+Public roadmap: https://operator.miraqlum.com/roadmap/
+Hungarian roadmap: https://operator.miraqlum.com/fejlodesi-terkep/
+Claude Community connector: https://claude.ai/plugins/id/plugin_01W4g4sYRKFDDb9NbdSasqQC?via=directory
