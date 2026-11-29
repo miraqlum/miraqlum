@@ -19,8 +19,8 @@
 
 | Explore MiraQlum | Learn more |
 | --- | --- |
-| [Getting started](https://github.com/miraqlum/miraqlum-operator/blob/main/docs/getting-started.md) | [Capabilities](https://github.com/miraqlum/miraqlum-operator#from-a-request-to-checked-wordpress-work) |
-| [Release downloads](https://github.com/miraqlum/miraqlum-operator/releases) | [Security architecture](https://github.com/miraqlum/miraqlum-operator/blob/main/docs/security-architecture.md) |
+| [Getting started](https://github.com/miraqlum/miraqlum-operator/blob/main/docs/getting-started.md) | [Capabilities](https://github.com/miraqlum/miraqlum-operator#what-you-can-do) |
+| [Release downloads](https://github.com/miraqlum/miraqlum-operator/releases) | [Architecture & MCP](https://github.com/miraqlum/miraqlum-operator/blob/main/docs/architecture.md) · [Security](https://github.com/miraqlum/miraqlum-operator/blob/main/docs/security-architecture.md) |
 | [Roadmap](https://operator.miraqlum.com/roadmap/) | [Support](https://github.com/miraqlum/miraqlum-operator/blob/main/SUPPORT.md) |
 
 MiraQlum discovers supported native WordPress capabilities and executes authorized tasks with durable job tracking and WordPress readback. Demonstrated workflows include Gutenberg, native Elementor, media, qualified SEO, installed-software maintenance and diagnostics. Local WordPress permissions remain in control.
