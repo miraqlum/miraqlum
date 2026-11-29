@@ -24,6 +24,6 @@ For account-specific help or possible vulnerabilities, use email.
 
 ## Availability
 
-The bilingual legal library is published. Owner-operated DEV/PROD **MiraQlum Operator 1.2.48** installations and normal updates that retained the site pairings are verified. WordPress.org publication and universal self-service availability are separate milestones (review: 2026-10-29). This documentation describes verified owner-operated capabilities and their limits. For current plan/fair-use offers refer to the official product site; for personal usage status use your authenticated MiraQlum connection.
+The public Connector 1.3.22 is independently available from the [official product repository](https://github.com/miraqlum/miraqlum-operator) and [installable ZIP](https://github.com/miraqlum/miraqlum-operator/releases/download/v1.3.22/miraqlum-operator-1.3.22.zip). The hosted service is separate; WordPress.org approval is not claimed. Current offers are on the [Plans page](https://operator.miraqlum.com/plans/). For account or site-specific assistance, contact support privately.
 
 [Usage policy](docs/usage-and-limits.md) · [Current plans](https://operator.miraqlum.com/plans/) · [Security reporting](SECURITY.md) · [FAQ](docs/faq.md)

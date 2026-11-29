@@ -20,7 +20,7 @@ Please avoid testing security issues on accounts or sites you do not own or lack
 
 ## Scope
 
-The public documentation repository does not contain the distributable WordPress Connector source or hosted-service code. Owner-operated Connector version 1.2.48 is verified; WordPress.org publication remains separate. Its documentation does not grant authorization to scan, exploit or alter production infrastructure.
+The [public product repository](https://github.com/miraqlum/miraqlum-operator) contains the distributable Connector source and releases. For current security boundaries and reporting, see its [security policy](https://github.com/miraqlum/miraqlum-operator/blob/main/SECURITY.md). The hosted service is separate. Documentation does not grant permission to scan or alter production infrastructure.
 
 ## Product security principles
 

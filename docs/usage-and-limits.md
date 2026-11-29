@@ -32,6 +32,6 @@ Daily and monthly boundaries are currently expressed by the service in UTC, whic
 
 ## Prices and paid availability
 
-Paid subscription purchase and Paddle-derived entitlements are **not yet presented here as live**. If paid plans become available, current terms and pre-purchase final totals will be shown on the official service website and relevant checkout. A different AI client may have its own independent subscription and usage costs.
+For available subscription options, checkout terms, taxes and cancellation information, consult the current [Plans page](https://operator.miraqlum.com/plans/) and [My Account](https://operator.miraqlum.com/my-account/). A different AI client may have independent subscription and usage costs.
 
 [Product site](https://operator.miraqlum.com/) · [Current plans](https://operator.miraqlum.com/plans/) · [Overview](overview.md) · [FAQ](faq.md)

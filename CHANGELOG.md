@@ -4,6 +4,12 @@ This changelog documents **verified user-facing milestones**, not internal sourc
 
 **Release convention:** hosted-service updates and WordPress Connector versions are separate; a service update does **not** imply a new plugin ZIP or public WordPress.org release. Dates refer to verified internal owner-operated milestones, not general availability.
 
+## 2026-11-29 — Independent public GitHub release
+
+The public Connector 1.3.22 is independently available from the [official product repository](https://github.com/miraqlum/miraqlum-operator) and [installable ZIP](https://github.com/miraqlum/miraqlum-operator/releases/download/v1.3.22/miraqlum-operator-1.3.22.zip). The hosted service is separate; WordPress.org approval is not claimed. Current offers are on the [Plans page](https://operator.miraqlum.com/plans/).
+
+See the [current product roadmap](https://github.com/miraqlum/miraqlum-operator/blob/main/docs/roadmap.md) and [release notes](https://github.com/miraqlum/miraqlum-operator/releases/tag/v1.3.22). Earlier entries below describe historical states at the stated dates.
+
 ## 2026-10-29 — MiraQlum Operator 1.2.48 DEV/PROD verification
 
 **Owner-operated release candidate — not a WordPress.org publication.**

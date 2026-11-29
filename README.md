@@ -1,90 +1,32 @@
 <div align="center">
+<img src="https://github.com/miraqlum/miraqlum-operator/raw/main/connector/miraqlum-operator/assets/miraqlum-symbol.png" width="96" alt="MiraQlum logo">
 
-<strong>miraQlum™</strong>
+# miraQlum™
 
-# MiraQlum Operator
+### Give your AI the ability to work on WordPress.
 
-### Your AI can work on your WordPress site — with MCP.
+**MiraQlum Operator connects ChatGPT and Claude to WordPress through MCP.**
 
-**Connect WordPress to ChatGPT or Claude through MCP. Ask once for supported work. See verified results.**
+[![Download free WordPress plugin](https://img.shields.io/badge/Download%20free%20plugin-1.3.22-8055D6?style=for-the-badge&logo=wordpress&logoColor=white)](https://github.com/miraqlum/miraqlum-operator/releases/download/v1.3.22/miraqlum-operator-1.3.22.zip)
 
-[Official product website](https://operator.miraqlum.com/) · [Knowledge Base](https://operator.miraqlum.com/knowledge-base/) · [Support](mailto:support@operator.miraqlum.com)
+[Download ZIP](https://github.com/miraqlum/miraqlum-operator/releases/download/v1.3.22/miraqlum-operator-1.3.22.zip) · [Product repository](https://github.com/miraqlum/miraqlum-operator) · [Official website](https://operator.miraqlum.com/) · [Plans](https://operator.miraqlum.com/plans/)
+
+**Install → Connect → Ask → Verify**
 
 </div>
 
----
+| Explore MiraQlum | Learn more |
+| --- | --- |
+| [Getting started](https://github.com/miraqlum/miraqlum-operator/blob/main/docs/getting-started.md) | [Capabilities](https://github.com/miraqlum/miraqlum-operator#from-a-request-to-checked-wordpress-work) |
+| [Release downloads](https://github.com/miraqlum/miraqlum-operator/releases) | [Security architecture](https://github.com/miraqlum/miraqlum-operator/blob/main/docs/security-architecture.md) |
+| [Roadmap](https://github.com/miraqlum/miraqlum-operator/blob/main/docs/roadmap.md) | [Support](https://github.com/miraqlum/miraqlum-operator/blob/main/SUPPORT.md) |
 
-## AI-powered WordPress operations, beyond suggestions
+MiraQlum discovers supported native WordPress capabilities and executes authorized tasks with durable job tracking and WordPress readback. Demonstrated workflows include Gutenberg, native Elementor, media, qualified SEO, installed-software maintenance and diagnostics. Local WordPress permissions remain in control.
 
-MiraQlum Operator connects an AI assistant to WordPress through the **Model Context Protocol (MCP)**. Instead of only suggesting edits, the assistant can discover the site's supported capabilities, prepare and carry out a user-authorized bounded task without repeated MiraQlum approval at every internal step, and check what actually happened. Initial connection and AI-client permissions, and newly higher-risk or out-of-scope work, can still require a separate authorization.
+The public Connector 1.3.22 is independently available from the [official product repository](https://github.com/miraqlum/miraqlum-operator) and [installable ZIP](https://github.com/miraqlum/miraqlum-operator/releases/download/v1.3.22/miraqlum-operator-1.3.22.zip). The hosted service is separate; WordPress.org approval is not claimed. Current offers are on the [Plans page](https://operator.miraqlum.com/plans/).
 
-**One MiraQlum connection. A small, stable MCP control surface. A growing universe of WordPress capabilities.**
+The Connector is GPL-2.0-or-later. The hosted service and its implementation are separate. This profile repository contains product documentation; the linked product repository contains the complete public Connector source and releases.
 
-| Ask once | Check the scope | MiraQlum works | Verify |
-|:---:|:---:|:---:|:---:|
-| Give one clear authorized task | Discover the site's supported, permitted actions | Carry out the bounded work without repetitive MiraQlum approval prompts | Read back the WordPress result and report its state |
+[AI-readable documentation](https://github.com/miraqlum/miraqlum-operator/blob/main/llms.txt) · [Usage & limits](docs/usage-and-limits.md) · [Privacy](https://operator.miraqlum.com/privacy-notice/) · [Terms](https://operator.miraqlum.com/terms-of-service/)
 
-### Real workflows demonstrated
-
-- **Content & Gutenberg:** draft creation, targeted editing, publication workflows, and WordPress content management.
-- **Native Elementor:** editable sections and elements, not a single uneditable HTML blob. Verified in owner-controlled WordPress workflows.
-- **Site maintenance:** supported plugin and theme management with targeted verification.
-- **Native site design:** selected theme appearance settings and WordPress menus in demonstrated environments, without requiring a new MCP connection.
-- **WordPress diagnostics:** site-health and environment checks, with clear boundaries around what can be repaired from WordPress.
-- **Usage visibility:** account-scoped daily allowance, remaining capacity, optional monthly bonuses, and readable reset information.
-
-These are **verified in specified owner-controlled environments**, not a promise to support every WordPress site, plugin, theme, hosting stack, or AI client.
-
-## Free usage, clear boundaries
-
-MiraQlum provides a real Free experience with a daily allowance, an eligible new-account Welcome period and optional bonuses. **Current plan details, fair-use rules and any prices are published on the [official product and plans page](https://operator.miraqlum.com/plans/)**, not fixed in this repository or in a WordPress plugin release. The applicable offer and, where relevant, tax-inclusive purchase total must be shown before purchase.
-
-Basic account and site information, relevant capability discovery, planning and accepted-job status are available within the current policy without separately spending daily work units. Authorized material WordPress change-sets are metered once; internal retries of the same accepted work do not count as a fresh user request. Other resource-intensive analysis is subject to fair use.
-
-To see **your own exact balance, bonuses and reset time**, ask your connected MiraQlum assistant. [Usage and limits explained →](docs/usage-and-limits.md)
-
-## Built with distinct responsibilities
-
-**WordPress Connector (plugin):** a thin, site-side integration that exposes supported WordPress capabilities under WordPress permissions.
-
-**MiraQlum hosted service:** identity, site authorization, planning, approved execution, result verification, and usage enforcement. Hosted service internals are not part of this public profile repository.
-
-**AI client:** ChatGPT or Claude can communicate with MiraQlum through MCP, subject to the client's supported features and the user's connection.
-
-[Technical overview →](docs/architecture.md) · [WordPress connector & source availability →](docs/wordpress-connector.md)
-
-## Download MiraQlum Operator
-
-The public **WordPress Connector 1.3.22** source and installable release are now available in the official product repository.
-
-**[Download the plugin and get started →](https://github.com/miraqlum/miraqlum-operator)**
-
-Use the named plugin ZIP in [Releases](https://github.com/miraqlum/miraqlum-operator/releases), not the automatic Source code ZIP. The hosted service is separate. This independent distribution does not claim WordPress.org approval.
-
-## Documentation
-
-| Start here | Purpose |
-|---|---|
-| [Product overview](docs/overview.md) | What MiraQlum does—and does not claim |
-| [Getting started](docs/getting-started.md) | The current supported onboarding journey |
-| [Usage & limits](docs/usage-and-limits.md) | Free, Welcome, bonuses, and accounting |
-| [Architecture](docs/architecture.md) | MCP, approval, verification, and boundaries |
-| [WordPress connector](docs/wordpress-connector.md) | Plugin/source/release status |
-| [FAQ](docs/faq.md) | Practical user and developer questions |
-| [Changelog](CHANGELOG.md) | User-facing product milestones |
-| [Security](SECURITY.md) · [Support](SUPPORT.md) | Private vulnerability reporting and customer help |
-| [AI-readable index](llms.txt) · [AI assistant guide](docs/ai-assistant-guide.md) | Canonical public facts and private-usage lookup guidance |
-
-## Terms, privacy and external service
-
-[Free plans](https://operator.miraqlum.com/plans/) · [Terms](https://operator.miraqlum.com/terms-of-service/) · [Privacy](https://operator.miraqlum.com/privacy-notice/) · [DPA](https://operator.miraqlum.com/data-processing-agreement/) · [Full legal library](https://operator.miraqlum.com/legal-compliance/)
-
-MiraQlum Operator uses an explicitly authorized WordPress connection and a separate hosted MCP service. Review the privacy and external-service disclosures before connecting.
-
-## Open development, clear boundaries
-
-Our **WordPress plugin distribution** is intended to be auditable and released with the appropriate GPL-compatible source and licensing information. **this profile repository contains documentation; the [product repository](https://github.com/miraqlum/miraqlum-operator) contains the distributable Connector source and releases**. The hosted service and its internal implementation are separate.
-
-**Contact:** [support@operator.miraqlum.com](mailto:support@operator.miraqlum.com) · [operator.miraqlum.com](https://operator.miraqlum.com/)
-
-<sub>MiraQlum Operator · MCP / WordPress / AI-assisted workflows · Connector publication links updated: 2026-11-29.</sub>
+Contact: support@operator.miraqlum.com
