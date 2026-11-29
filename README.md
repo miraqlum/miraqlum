@@ -11,9 +11,11 @@
 
 [Download ZIP](https://github.com/miraqlum/miraqlum-operator/releases/download/v1.3.22/miraqlum-operator-1.3.22.zip) · [Product repository](https://github.com/miraqlum/miraqlum-operator) · [Official website](https://operator.miraqlum.com/) · [Plans](https://operator.miraqlum.com/plans/)
 
-[Claude Community connector](https://claude.ai/plugins/id/plugin_01W4g4sYRKFDDb9NbdSasqQC?via=directory) · [Public roadmap](https://operator.miraqlum.com/roadmap/) · [Magyar fejlődési térkép](https://operator.miraqlum.com/fejlodesi-terkep/)
+[Claude Community connector](https://claude.ai/plugins/id/plugin_01W4g4sYRKFDDb9NbdSasqQC) · [Public roadmap](https://operator.miraqlum.com/roadmap/) · [Magyar fejlődési térkép](https://operator.miraqlum.com/fejlodesi-terkep/)
 
 [Official MCP Registry — public server record](https://registry.modelcontextprotocol.io/v0.1/servers/io.github.miraqlum%2Fmiraqlum-operator/versions/latest) · [mcptry — independent availability status](https://mcptry.com/servers/io.github.miraqlum/miraqlum-operator)
+
+[Connect ChatGPT as a custom MCP plugin](https://operator.miraqlum.com/how-it-works/) (eligible accounts and workspaces; full write access depends on client permissions).
 
 **Install → Connect → Ask → Verify**
 
@@ -33,6 +35,6 @@ The Connector is GPL-2.0-or-later. The hosted service and its implementation are
 
 [AI-readable documentation](https://github.com/miraqlum/miraqlum-operator/blob/main/llms.txt) · [Usage & limits](docs/usage-and-limits.md) · [Privacy](https://operator.miraqlum.com/privacy-notice/) · [Terms](https://operator.miraqlum.com/terms-of-service/)
 
-The MCP Registry metadata version is independent of the WordPress Connector release version. The Claude listing is Community, not Anthropic Verified.
+The latest official MCP Registry metadata and public WordPress Connector release both use version 1.3.22. Earlier Registry versions are historical metadata records. Claude is listed in the Community directory, not Anthropic Verified.
 
 Contact: support@operator.miraqlum.com
