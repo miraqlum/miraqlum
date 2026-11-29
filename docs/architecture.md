@@ -1,6 +1,6 @@
 # Current security architecture
 
-The public Connector 1.3.22 is independently available from the [official product repository](https://github.com/miraqlum/miraqlum-operator) and [installable ZIP](https://github.com/miraqlum/miraqlum-operator/releases/download/v1.3.22/miraqlum-operator-1.3.22.zip). The hosted service is separate; WordPress.org approval is not claimed. Current offers are on the [Plans page](https://operator.miraqlum.com/plans/).
+The public Connector 1.3.23 is independently available from the [official product repository](https://github.com/miraqlum/miraqlum-operator) and [installable ZIP](https://github.com/miraqlum/miraqlum-operator/releases/download/v1.3.23/miraqlum-operator-1.3.23.zip). The hosted service is separate; WordPress.org approval is not claimed. Current offers are on the [Plans page](https://operator.miraqlum.com/plans/).
 
 **Current canonical documentation:** [Current security architecture](https://github.com/miraqlum/miraqlum-operator/blob/main/docs/security-architecture.md).
 

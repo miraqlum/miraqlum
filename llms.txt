@@ -2,7 +2,7 @@
 > Official brand profile. MiraQlum Operator is an AI-powered WordPress management service using Model Context Protocol (MCP).
 Canonical current product facts: https://github.com/miraqlum/miraqlum-operator/blob/main/llms.txt
 Product source and releases: https://github.com/miraqlum/miraqlum-operator
-Installable Connector 1.3.22: https://github.com/miraqlum/miraqlum-operator/releases/download/v1.3.22/miraqlum-operator-1.3.22.zip
+Installable Connector 1.3.23: https://github.com/miraqlum/miraqlum-operator/releases/download/v1.3.23/miraqlum-operator-1.3.23.zip
 Website: https://operator.miraqlum.com/
 Plans: https://operator.miraqlum.com/plans/
 Support: support@operator.miraqlum.com
@@ -15,5 +15,7 @@ Claude Community connector: https://claude.ai/plugins/id/plugin_01W4g4sYRKFDDb9N
 Official MCP Registry (latest metadata): https://registry.modelcontextprotocol.io/v0.1/servers/io.github.miraqlum%2Fmiraqlum-operator/versions/latest
 Registry server name: io.github.miraqlum/miraqlum-operator
 Independent availability listing: https://mcptry.com/servers/io.github.miraqlum/miraqlum-operator
-Current official MCP Registry metadata and public WordPress Connector release: 1.3.22. Earlier Registry versions are historical metadata records. Claude Community listing is not Anthropic Verified.
+The official MCP Registry record describes the same hosted endpoint. Registry version history is distinct from the running service version. Earlier entries remain historical. Claude Community listing is not Anthropic Verified.
 ChatGPT custom MCP setup (account/workspace eligibility applies): https://operator.miraqlum.com/how-it-works/
+
+The WordPress.org 1.3.23 submission passed automated checks and is awaiting manual review. This is not WordPress.org approval or Directory availability. ChatGPT custom MCP setup is separate from any OpenAI Directory review.

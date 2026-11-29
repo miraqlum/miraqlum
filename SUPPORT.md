@@ -24,6 +24,6 @@ For account-specific help or possible vulnerabilities, use email.
 
 ## Availability
 
-The public Connector 1.3.22 is independently available from the [official product repository](https://github.com/miraqlum/miraqlum-operator) and [installable ZIP](https://github.com/miraqlum/miraqlum-operator/releases/download/v1.3.22/miraqlum-operator-1.3.22.zip). The hosted service is separate; WordPress.org approval is not claimed. Current offers are on the [Plans page](https://operator.miraqlum.com/plans/). For account or site-specific assistance, contact support privately.
+The public Connector 1.3.23 is independently available from the [official product repository](https://github.com/miraqlum/miraqlum-operator) and [installable ZIP](https://github.com/miraqlum/miraqlum-operator/releases/download/v1.3.23/miraqlum-operator-1.3.23.zip). The hosted service is separate; WordPress.org approval is not claimed. Current offers are on the [Plans page](https://operator.miraqlum.com/plans/). For account or site-specific assistance, contact support privately.
 
 [Usage policy](docs/usage-and-limits.md) · [Current plans](https://operator.miraqlum.com/plans/) · [Security reporting](SECURITY.md) · [FAQ](docs/faq.md)

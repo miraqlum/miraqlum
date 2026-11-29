@@ -4,6 +4,15 @@ This changelog documents **verified user-facing milestones**, not internal sourc
 
 **Release convention:** hosted-service updates and WordPress Connector versions are separate; a service update does **not** imply a new plugin ZIP or public WordPress.org release. Dates refer to verified internal owner-operated milestones, not general availability.
 
+## 2026-11-29 — Connector 1.3.23 public release
+
+- [Download the installable 1.3.23 ZIP](https://github.com/miraqlum/miraqlum-operator/releases/download/v1.3.23/miraqlum-operator-1.3.23.zip) from the [official release](https://github.com/miraqlum/miraqlum-operator/releases/tag/v1.3.23).
+- Clearer hosted-service, data-exchange and native maintenance documentation.
+- Existing service-portal embeds are preserved within the same content target, field and prior occurrence count, without new script-insertion permission.
+- Compatible same-channel updates preserve the connection and local permission model.
+
+WordPress.org automated submission checks passed; manual review is pending. This is an independent GitHub release, not a WordPress.org publication or approval. The earlier 1.3.22 release and historical entries below are unchanged.
+
 ## 2026-11-29 — Independent public GitHub release
 
 The public Connector 1.3.22 is independently available from the [official product repository](https://github.com/miraqlum/miraqlum-operator) and [installable ZIP](https://github.com/miraqlum/miraqlum-operator/releases/download/v1.3.22/miraqlum-operator-1.3.22.zip). The hosted service is separate; WordPress.org approval is not claimed. Current offers are on the [Plans page](https://operator.miraqlum.com/plans/).
@@ -98,7 +107,6 @@ These owner-controlled demonstrations are recorded as verified technical milesto
 
 ## Not released / not claimed here
 
-- A public GitHub distribution of the complete WordPress Connector source.
 - WordPress.org Plugin Directory approval.
 - Paddle paid checkout, customer billing, or production payment-derived entitlements.
 - Universal support for all plugins/themes/hosting platforms.

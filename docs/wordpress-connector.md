@@ -1,8 +1,8 @@
 # WordPress Connector — source and releases
 
-The official public Connector **1.3.22** source and installable ZIP are available in the dedicated [MiraQlum Operator repository](https://github.com/miraqlum/miraqlum-operator).
+The official public Connector **1.3.23** source and installable ZIP are available in the dedicated [MiraQlum Operator repository](https://github.com/miraqlum/miraqlum-operator).
 
-- [Download the named plugin ZIP](https://github.com/miraqlum/miraqlum-operator/releases/download/v1.3.22/miraqlum-operator-1.3.22.zip)
+- [Download the named plugin ZIP](https://github.com/miraqlum/miraqlum-operator/releases/download/v1.3.23/miraqlum-operator-1.3.23.zip)
 - [Getting started](https://github.com/miraqlum/miraqlum-operator/blob/main/docs/getting-started.md)
 - [Complete Connector source](https://github.com/miraqlum/miraqlum-operator/tree/main/connector/miraqlum-operator)
 - [Release integrity and process](https://github.com/miraqlum/miraqlum-operator/blob/main/docs/releases.md)
