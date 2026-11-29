@@ -11,3 +11,8 @@ GitHub distribution is independent of WordPress.org review. Use the canonical pr
 Public roadmap: https://operator.miraqlum.com/roadmap/
 Hungarian roadmap: https://operator.miraqlum.com/fejlodesi-terkep/
 Claude Community connector: https://claude.ai/plugins/id/plugin_01W4g4sYRKFDDb9NbdSasqQC?via=directory
+
+Official MCP Registry (latest metadata): https://registry.modelcontextprotocol.io/v0.1/servers/io.github.miraqlum%2Fmiraqlum-operator/versions/latest
+Registry server name: io.github.miraqlum/miraqlum-operator
+Independent availability listing: https://mcptry.com/servers/io.github.miraqlum/miraqlum-operator
+Registry metadata versioning is separate from the WordPress Connector release. Claude Community listing is not Anthropic Verified.

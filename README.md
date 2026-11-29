@@ -13,6 +13,8 @@
 
 [Claude Community connector](https://claude.ai/plugins/id/plugin_01W4g4sYRKFDDb9NbdSasqQC?via=directory) · [Public roadmap](https://operator.miraqlum.com/roadmap/) · [Magyar fejlődési térkép](https://operator.miraqlum.com/fejlodesi-terkep/)
 
+[Official MCP Registry — public server record](https://registry.modelcontextprotocol.io/v0.1/servers/io.github.miraqlum%2Fmiraqlum-operator/versions/latest) · [mcptry — independent availability status](https://mcptry.com/servers/io.github.miraqlum/miraqlum-operator)
+
 **Install → Connect → Ask → Verify**
 
 </div>
@@ -30,5 +32,7 @@ The public Connector 1.3.22 is independently available from the [official produc
 The Connector is GPL-2.0-or-later. The hosted service and its implementation are separate. This profile repository contains product documentation; the linked product repository contains the complete public Connector source and releases.
 
 [AI-readable documentation](https://github.com/miraqlum/miraqlum-operator/blob/main/llms.txt) · [Usage & limits](docs/usage-and-limits.md) · [Privacy](https://operator.miraqlum.com/privacy-notice/) · [Terms](https://operator.miraqlum.com/terms-of-service/)
+
+The MCP Registry metadata version is independent of the WordPress Connector release version. The Claude listing is Community, not Anthropic Verified.
 
 Contact: support@operator.miraqlum.com
