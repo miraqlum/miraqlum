@@ -7,9 +7,9 @@
 
 **MiraQlum Operator connects ChatGPT and Claude to WordPress through MCP.**
 
-[![Download free WordPress plugin](https://img.shields.io/badge/Download%20free%20plugin-1.3.23-8055D6?style=for-the-badge&logo=wordpress&logoColor=white)](https://github.com/miraqlum/miraqlum-operator/releases/download/v1.3.23/miraqlum-operator-1.3.23.zip)
+[![Download free WordPress plugin](https://img.shields.io/badge/Download%20free%20plugin-1.3.28-8055D6?style=for-the-badge&logo=wordpress&logoColor=white)](https://github.com/miraqlum/miraqlum-operator/releases/download/v1.3.28/miraqlum-operator-1.3.28.zip)
 
-[Download ZIP](https://github.com/miraqlum/miraqlum-operator/releases/download/v1.3.23/miraqlum-operator-1.3.23.zip) · [Product repository](https://github.com/miraqlum/miraqlum-operator) · [Official website](https://operator.miraqlum.com/) · [Plans](https://operator.miraqlum.com/plans/)
+[Download ZIP](https://github.com/miraqlum/miraqlum-operator/releases/download/v1.3.28/miraqlum-operator-1.3.28.zip) · [Product repository](https://github.com/miraqlum/miraqlum-operator) · [Official website](https://operator.miraqlum.com/) · [Plans](https://operator.miraqlum.com/plans/)
 
 [Claude Community connector](https://claude.ai/plugins/id/plugin_01W4g4sYRKFDDb9NbdSasqQC) · [Public roadmap](https://operator.miraqlum.com/roadmap/) · [Magyar fejlődési térkép](https://operator.miraqlum.com/fejlodesi-terkep/)
 
@@ -29,9 +29,9 @@
 
 MiraQlum discovers supported native WordPress capabilities and executes authorized tasks with durable job tracking and WordPress readback. Demonstrated workflows include Gutenberg, native Elementor, media, qualified SEO, installed-software maintenance and diagnostics. Local WordPress permissions remain in control.
 
-The public Connector 1.3.23 is independently available from the [official product repository](https://github.com/miraqlum/miraqlum-operator) and [installable ZIP](https://github.com/miraqlum/miraqlum-operator/releases/download/v1.3.23/miraqlum-operator-1.3.23.zip). The hosted service is separate; WordPress.org approval is not claimed. Current offers are on the [Plans page](https://operator.miraqlum.com/plans/).
+The public Connector 1.3.28 is independently available from the [official product repository](https://github.com/miraqlum/miraqlum-operator) and [installable ZIP](https://github.com/miraqlum/miraqlum-operator/releases/download/v1.3.28/miraqlum-operator-1.3.28.zip). The hosted service is separate; WordPress.org approval is not claimed. Current offers are on the [Plans page](https://operator.miraqlum.com/plans/).
 
-The WordPress.org 1.3.23 submission passed automated checks and is awaiting manual review. This is not WordPress.org approval or Directory availability. ChatGPT custom MCP setup is separate from any OpenAI Directory review.
+WordPress.org review is in progress; approval is not claimed. This is not WordPress.org approval or Directory availability. ChatGPT custom MCP setup is separate from any OpenAI Directory review.
 
 The Connector is GPL-2.0-or-later. The hosted service and its implementation are separate. This profile repository contains product documentation; the linked product repository contains the complete public Connector source and releases.
 

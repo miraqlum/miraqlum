@@ -1,6 +1,6 @@
 # Product and installation questions
 
-The public Connector 1.3.23 is independently available from the [official product repository](https://github.com/miraqlum/miraqlum-operator) and [installable ZIP](https://github.com/miraqlum/miraqlum-operator/releases/download/v1.3.23/miraqlum-operator-1.3.23.zip). The hosted service is separate; WordPress.org approval is not claimed. Current offers are on the [Plans page](https://operator.miraqlum.com/plans/).
+The public Connector 1.3.28 is independently available from the [official product repository](https://github.com/miraqlum/miraqlum-operator) and [installable ZIP](https://github.com/miraqlum/miraqlum-operator/releases/download/v1.3.28/miraqlum-operator-1.3.28.zip). The hosted service is separate; WordPress.org approval is not claimed. Current offers are on the [Plans page](https://operator.miraqlum.com/plans/).
 
 **Current canonical documentation:** [Product and installation questions](https://github.com/miraqlum/miraqlum-operator/blob/main/README.md).
 
