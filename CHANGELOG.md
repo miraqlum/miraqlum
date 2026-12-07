@@ -1,5 +1,14 @@
 # MiraQlum Operator — Public changelog
 
+## 2026-12-07 — Connector 1.3.29
+
+- Focus the current release on authorized, non-administrative native WordPress workflows.
+- Remove remote plugin and theme administration; retain read-only software inventory, update checks and diagnostics.
+- Preserve content, media, native design, supported SEO, local authorization and connection-revocation safeguards.
+- Recommend the exact public [1.3.29 release](https://github.com/miraqlum/miraqlum-operator/releases/tag/v1.3.29).
+
+Earlier entries document historical capabilities and do not define the current feature set. Earlier releases remain unchanged as history. WordPress.org review is in progress; approval is not claimed.
+
 This changelog documents **verified user-facing milestones**, not internal source commits, unpublished security details, infrastructure topology or proprietary hosted-service implementation.
 
 **Release convention:** hosted-service updates and WordPress Connector versions are separate; a service update does **not** imply a new plugin ZIP or public WordPress.org release. Dates refer to verified internal owner-operated milestones, not general availability.
