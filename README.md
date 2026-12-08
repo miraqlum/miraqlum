@@ -27,6 +27,22 @@
 | [Release downloads](https://github.com/miraqlum/miraqlum-operator/releases) | [Architecture & MCP](https://github.com/miraqlum/miraqlum-operator/blob/main/docs/architecture.md) · [Security](https://github.com/miraqlum/miraqlum-operator/blob/main/docs/security-architecture.md) |
 | [Roadmap](https://operator.miraqlum.com/roadmap/) | [Support](https://github.com/miraqlum/miraqlum-operator/blob/main/SUPPORT.md) |
 
+## Connect WordPress to AI: video tutorials
+
+**Start here: [Complete WordPress MCP connection guide](https://youtu.be/nB4gO7w8uGs).** Follow the WordPress setup, then choose ChatGPT or Claude; you do not need both AI clients.
+
+[![Watch the complete WordPress MCP connection guide for ChatGPT and Claude](https://i.ytimg.com/vi/nB4gO7w8uGs/hqdefault.jpg)](https://youtu.be/nB4gO7w8uGs)
+
+| Setup step | English tutorial |
+| --- | --- |
+| Connect your WordPress website | [How to Connect WordPress to AI (ChatGPT & Claude)](https://youtu.be/46HhCUyQ6H8) |
+| Choose ChatGPT | [How to Connect ChatGPT to WordPress](https://youtu.be/mL5uYVkFW6c) |
+| Choose Claude | [How to Connect Claude AI to WordPress](https://youtu.be/zZtAJ6u8Vog) |
+
+English narration and captions. ChatGPT custom MCP availability depends on your account and workspace. The Claude tutorial uses the MiraQlum Operator Community connector. These are connection tutorials; native editing capabilities depend on the site's providers and local permissions.
+
+[Written setup and all four videos](https://operator.miraqlum.com/how-it-works/#video-tutorials) · [Magyar útmutató, angol videókkal](https://operator.miraqlum.com/hogyan-mukodik/#video-tutorials)
+
 MiraQlum discovers supported native WordPress capabilities and executes authorized tasks with durable job tracking and WordPress readback. Supported workflows include Gutenberg, native Elementor, media, qualified SEO, content data, read-only software inventory, update checks and diagnostics. Local WordPress permissions remain in control. Remote plugin and theme administration is not part of Connector 1.3.29; manage software locally in WordPress.
 
 The public Connector 1.3.29 is independently available from the [official product repository](https://github.com/miraqlum/miraqlum-operator) and [installable ZIP](https://github.com/miraqlum/miraqlum-operator/releases/download/v1.3.29/miraqlum-operator-1.3.29.zip). The hosted service is separate; WordPress.org approval is not claimed. Current offers are on the [Plans page](https://operator.miraqlum.com/plans/).
