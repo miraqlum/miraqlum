@@ -1,8 +1,8 @@
 # WordPress Connector — source and releases
 
-The official public Connector **1.3.29** source and installable ZIP are available in the dedicated [MiraQlum Operator repository](https://github.com/miraqlum/miraqlum-operator).
+The official public Connector **1.3.35** source and installable ZIP are available in the dedicated [MiraQlum Operator repository](https://github.com/miraqlum/miraqlum-operator).
 
-- [Download the named plugin ZIP](https://github.com/miraqlum/miraqlum-operator/releases/download/v1.3.29/miraqlum-operator-1.3.29.zip)
+- [Download the named plugin ZIP](https://github.com/miraqlum/miraqlum-operator/releases/download/v1.3.35/miraqlum-operator-1.3.35.zip)
 - [Getting started](https://github.com/miraqlum/miraqlum-operator/blob/main/docs/getting-started.md)
 - [Complete Connector source](https://github.com/miraqlum/miraqlum-operator/tree/main/connector/miraqlum-operator)
 - [Release integrity and process](https://github.com/miraqlum/miraqlum-operator/blob/main/docs/releases.md)
@@ -17,4 +17,4 @@ This profile repository remains a product introduction; the dedicated product re
 
 Updated 7 December 2026.
 
-Connector 1.3.29 focuses on authorized, non-administrative WordPress workflows: content, media, native design, supported SEO and content data. Read-only plugin/theme inventories, update checks and diagnostics remain available. Remote plugin and theme administration has been removed; manage software locally in WordPress. Existing local revocation safeguards are preserved.
+Connector 1.3.35 focuses on authorized, non-administrative WordPress workflows: content, media, native design, supported SEO and content data. Read-only plugin/theme inventories, update checks and diagnostics remain available. Remote plugin and theme administration has been removed; manage software locally in WordPress. Existing local revocation safeguards are preserved.

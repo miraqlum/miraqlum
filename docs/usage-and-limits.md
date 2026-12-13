@@ -35,3 +35,5 @@ Daily and monthly boundaries are currently expressed by the service in UTC, whic
 For available subscription options, checkout terms, taxes and cancellation information, consult the current [Plans page](https://operator.miraqlum.com/plans/) and [My Account](https://operator.miraqlum.com/my-account/). A different AI client may have independent subscription and usage costs.
 
 [Product site](https://operator.miraqlum.com/) · [Current plans](https://operator.miraqlum.com/plans/) · [Overview](overview.md) · [FAQ](faq.md)
+
+[Current dated public plan and price snapshot](https://github.com/miraqlum/miraqlum-operator/blob/main/docs/plans-and-usage.md). The live offer and checkout remain authoritative.
