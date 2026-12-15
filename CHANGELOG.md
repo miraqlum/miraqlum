@@ -1,13 +1,23 @@
 # MiraQlum Operator — Public changelog
 
+## 2026-12-15 — Connector 1.3.36
+
+- The first fully automated update from a published [GitHub release](https://github.com/miraqlum/miraqlum-operator/releases/tag/v1.3.36) reached the [WordPress Plugin Directory](https://wordpress.org/plugins/miraqlum-operator/).
+- Text edits now preserve existing image decoding settings and link underline spacing. Messages distinguish content safety checks from missing permissions.
+- WordPress handles plugin updates. Compatible updates within the same channel retain the existing connection.
+
+## 2026-12-14 — First WordPress.org release
+
+MiraQlum Operator 1.3.35 was approved and published in the WordPress Plugin Directory.
+
 ## 2026-12-13 — Connector 1.3.35
 
 - Publish the stable [Connector 1.3.35](https://github.com/miraqlum/miraqlum-operator/releases/tag/v1.3.35) with its unchanged installable ZIP and file-level checksum manifest.
 - Preserve native Gutenberg editorial content and Elementor design while improving WordPress 7.2 compatibility and locally qualified native discovery.
 - Keep existing local permissions, connection/revocation safeguards and the non-administrative scope.
-- Refresh public setup, video, capability, security and plan documentation. The hosted service observed today is 0.15.48 and remains separately maintained; its source is not published.
+- Refresh public setup, video, capability, security and plan documentation. The hosted service observed on December 13 was 0.15.48 and remains separately maintained; its source is not published.
 
-WordPress.org review is in progress. Directory listings and public release checks do not imply platform verification or an independent security audit. Current plan availability is described on the [official Plans page](https://operator.miraqlum.com/plans/).
+WordPress.org review was still in progress at the time. Directory listings and public release checks do not imply platform verification or an independent security audit. Current plan availability is described on the [official Plans page](https://operator.miraqlum.com/plans/).
 
 
 ## 2026-12-07 — Connector 1.3.29
@@ -126,7 +136,6 @@ These owner-controlled demonstrations are recorded as verified technical milesto
 
 ## Not released / not claimed here
 
-- WordPress.org Plugin Directory approval.
 - Independent validation of a completed customer purchase and end-to-end paid lifecycle. Current checkout availability is described on the official Plans page.
 - Universal support for all plugins/themes/hosting platforms.
 - Guaranteed recovery from a completely offline WordPress or hosting environment.
