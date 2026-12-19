@@ -7,9 +7,9 @@
 
 **MiraQlum Operator connects ChatGPT and Claude to WordPress through MCP.**
 
-[![Download free WordPress plugin](https://img.shields.io/badge/Download%20free%20plugin-1.3.36-8055D6?style=for-the-badge&logo=wordpress&logoColor=white)](https://github.com/miraqlum/miraqlum-operator/releases/download/v1.3.36/miraqlum-operator-1.3.36.zip)
+[![Download free WordPress plugin](https://img.shields.io/badge/Download%20free%20plugin-1.3.40-8055D6?style=for-the-badge&logo=wordpress&logoColor=white)](https://github.com/miraqlum/miraqlum-operator/releases/download/v1.3.40/miraqlum-operator-1.3.40.zip)
 
-[Install from WordPress.org](https://wordpress.org/plugins/miraqlum-operator/) · [Download ZIP](https://github.com/miraqlum/miraqlum-operator/releases/download/v1.3.36/miraqlum-operator-1.3.36.zip) · [Product repository](https://github.com/miraqlum/miraqlum-operator) · [Official website](https://operator.miraqlum.com/) · [Plans](https://operator.miraqlum.com/plans/)
+[Install from WordPress.org](https://wordpress.org/plugins/miraqlum-operator/) · [Download ZIP](https://github.com/miraqlum/miraqlum-operator/releases/download/v1.3.40/miraqlum-operator-1.3.40.zip) · [Product repository](https://github.com/miraqlum/miraqlum-operator) · [Official website](https://operator.miraqlum.com/) · [Plans](https://operator.miraqlum.com/plans/)
 
 [Claude Community connector](https://claude.ai/plugins/id/plugin_01W4g4sYRKFDDb9NbdSasqQC) · [Product Hunt](https://www.producthunt.com/products/miraqlum-operator) · [SourceForge](https://sourceforge.net/projects/miraqlum-operator/) · [Public roadmap](https://operator.miraqlum.com/roadmap/) · [Magyar fejlődési térkép](https://operator.miraqlum.com/fejlodesi-terkep/)
 
@@ -43,9 +43,9 @@ English narration and captions. ChatGPT custom MCP availability depends on your 
 
 [Written setup and all four videos](https://operator.miraqlum.com/how-it-works/#video-tutorials) · [Magyar útmutató, angol videókkal](https://operator.miraqlum.com/hogyan-mukodik/#video-tutorials)
 
-MiraQlum discovers supported native WordPress capabilities and executes authorized tasks with durable job tracking and WordPress readback. Supported workflows include Gutenberg, native Elementor, media, qualified SEO, content data, read-only software inventory, update checks and diagnostics. Local WordPress permissions remain in control. Remote plugin and theme administration is not part of Connector 1.3.36; manage software locally in WordPress.
+MiraQlum discovers supported native WordPress capabilities and executes authorized tasks with durable job tracking and WordPress readback. Supported workflows include Gutenberg, native Elementor, media, qualified SEO, content data, read-only software inventory, update checks and diagnostics. Local WordPress permissions remain in control. For supported plugin and theme maintenance or approved website code tasks, the optional free Extra add-on uses the existing connection and separate local permissions. [Extra repository](https://github.com/miraqlum/miraqlum-operator-extra) · [Extra 1.1.2 release](https://github.com/miraqlum/miraqlum-operator-extra/releases/tag/v1.1.2)
 
-Install MiraQlum Operator 1.3.36 from the [WordPress Plugin Directory](https://wordpress.org/plugins/miraqlum-operator/) or use the [GitHub ZIP](https://github.com/miraqlum/miraqlum-operator/releases/download/v1.3.36/miraqlum-operator-1.3.36.zip). The hosted service is separate. Current offers are on the [Plans page](https://operator.miraqlum.com/plans/).
+Install MiraQlum Operator 1.3.40 from the [WordPress Plugin Directory](https://wordpress.org/plugins/miraqlum-operator/) or use the [GitHub ZIP](https://github.com/miraqlum/miraqlum-operator/releases/download/v1.3.40/miraqlum-operator-1.3.40.zip). The hosted service is separate. Current offers are on the [Plans page](https://operator.miraqlum.com/plans/).
 
 ChatGPT custom MCP setup is separate from any OpenAI Directory review.
 
