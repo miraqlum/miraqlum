@@ -24,6 +24,6 @@ For account-specific help or possible vulnerabilities, use email.
 
 ## Availability
 
-Install MiraQlum Operator 1.3.36 from the [WordPress Plugin Directory](https://wordpress.org/plugins/miraqlum-operator/) or use the [GitHub ZIP](https://github.com/miraqlum/miraqlum-operator/releases/download/v1.3.36/miraqlum-operator-1.3.36.zip). The hosted service is separate. Current offers are on the [Plans page](https://operator.miraqlum.com/plans/). For account or site-specific assistance, contact support privately.
+Install MiraQlum Operator from the [WordPress Plugin Directory](https://wordpress.org/plugins/miraqlum-operator/) or use the [latest GitHub release](https://github.com/miraqlum/miraqlum-operator/releases/latest). The hosted service is separate. Current offers are on the [Plans page](https://operator.miraqlum.com/plans/). For account or site-specific assistance, contact support privately.
 
 [Usage policy](docs/usage-and-limits.md) · [Current plans](https://operator.miraqlum.com/plans/) · [Security reporting](SECURITY.md) · [FAQ](docs/faq.md)

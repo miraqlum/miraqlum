@@ -1,8 +1,8 @@
 # WordPress Connector — source and releases
 
-The official public Connector **1.3.36** source and installable ZIP are available in the dedicated [MiraQlum Operator repository](https://github.com/miraqlum/miraqlum-operator).
+The official public Connector source and installable ZIP are available in the dedicated [MiraQlum Operator repository](https://github.com/miraqlum/miraqlum-operator).
 
-- [Download the named plugin ZIP](https://github.com/miraqlum/miraqlum-operator/releases/download/v1.3.36/miraqlum-operator-1.3.36.zip)
+- [Download the plugin ZIP from the latest release](https://github.com/miraqlum/miraqlum-operator/releases/latest)
 - [Getting started](https://github.com/miraqlum/miraqlum-operator/blob/main/docs/getting-started.md)
 - [Complete Connector source](https://github.com/miraqlum/miraqlum-operator/tree/main/connector/miraqlum-operator)
 - [Release integrity and process](https://github.com/miraqlum/miraqlum-operator/blob/main/docs/releases.md)
@@ -15,6 +15,4 @@ WordPress handles Directory updates. For a compatible update within the same cha
 
 This profile repository remains a product introduction; the dedicated product repository is the current source for Connector installation, downloads and release status.
 
-Updated 15 December 2026.
-
-Connector 1.3.36 focuses on authorized, non-administrative WordPress workflows: content, media, native design, supported SEO and content data. Read-only plugin/theme inventories, update checks and diagnostics remain available. Remote plugin and theme administration has been removed; manage software locally in WordPress. Existing local revocation safeguards are preserved.
+MiraQlum Operator works with content, media, native design, supported SEO and content data, within the permissions you save in WordPress. Plugin and theme inventories, update checks and diagnostics are read-only. For supported plugin and theme maintenance or approved website code tasks, add the optional free [MiraQlum Operator Extra](https://github.com/miraqlum/miraqlum-operator-extra). It uses the same connection and needs its own permission on your site. [Download the latest Extra ZIP](https://github.com/miraqlum/miraqlum-operator-extra/releases/latest/download/miraqlum-operator-extra.zip)
